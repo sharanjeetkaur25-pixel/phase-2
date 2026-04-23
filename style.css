@@ -1,0 +1,246 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d1d5db;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    color: white;
+    font-size: 2.3rem;
+}
+
+header p {
+    color: #e5e7eb;
+}
+
+/* IMAGES */
+img {
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* MAIN CARDS */
+main,
+.profile-container,
+.courses-container,
+form,
+.contact {
+    background: white;
+    width: 85%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* PROFILE IMAGE */
+.profile-container img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* COURSES IMAGE */
+.courses img {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* COURSE CARDS */
+.courses-container ul {
+    list-style: none;
+}
+
+.courses-container li {
+    background: #f3f4f6;
+    margin: 15px 0;
+    padding: 18px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.courses-container li:hover {
+    transform: translateY(-5px);
+    background: #e5e7eb;
+}
+
+
+/* TABLE */
+table {
+    width: 85%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+th {
+    background: #4b5563; /* softer grey instead of gradient */
+    color: white;
+    font-weight: 500;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    color: #444;
+}
+
+/* lighter rows */
+tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* subtle hover */
+tr:hover {
+    background: #f1f5f9;
+}
+
+
+/* FORM */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* CONTACT */
+.contact {
+    text-align: left;
+}
+
+.contact h2 {
+    margin-top: 15px;
+    color: #374151;
+}
+
+.contact p {
+    margin: 8px 0 15px;
+    font-size: 1rem;
+}
+
+.contact a {
+    color: #374151;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+
+/* ===================== */
+/* RESPONSIVE DESIGN */
+/* ===================== */
+
+/* Tablet */
+@media (max-width: 768px) {
+    main,
+    .profile-container,
+    .courses-container,
+    form,
+    .contact {
+        width: 95%;
+    }
+
+    .courses img {
+        width: 200px;
+        height: 120px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    .courses img {
+        width: 100%;
+        height: 180px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    button {
+        width: 100%;
+    }
+}

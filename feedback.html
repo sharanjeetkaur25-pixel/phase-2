@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Submit Feedback</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="feedback">
+
+<nav>
+<a href="home.html">Home</a>
+<a href="profile.html">Profile</a>
+<a href="courses.html">Courses</a>
+<a href="grades.html">Grades</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+<h1>Submit Feedback</h1>
+</header>
+
+<form action="#" method="post">
+
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name" required><br><br>
+
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email" required><br><br>
+
+<label>Was this website helpful?</label><br>
+
+<label>
+<input type="radio" name="helpful" value="yes" required> Yes
+</label>
+
+<label>
+<input type="radio" name="helpful" value="no"> No
+</label>
+<br><br>
+
+<label for="rating">Rate Us:</label><br>
+<select id="rating" name="rating">
+<option value="excellent">Excellent</option>
+<option value="good">Good</option>
+<option value="average">Average</option>
+<option value="poor">Poor</option>
+</select>
+<br><br>
+
+<label for="comments">Your Feedback:</label><br>
+<textarea id="comments" name="comments" rows="4" cols="30"></textarea>
+<br><br>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<footer>
+<p>© 2025 Student Portal</p>
+</footer>
+
+</body>
+</html>
+
